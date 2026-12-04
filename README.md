@@ -1,4 +1,4 @@
-# DocTraceAI — Multi-PDF Grounded Q&A System
+# DocTraceAI - Multi-PDF Grounded Q&A System
 
 A modular Retrieval-Augmented Generation (RAG) application built with Python, LangChain (LCEL), ChromaDB, and Groq that answers questions strictly from uploaded PDF documents with exact file and page citations.
 ![alt text](image.png)
