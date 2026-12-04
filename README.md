@@ -5,7 +5,7 @@ A modular Retrieval-Augmented Generation (RAG) application built with Python, La
 ## Features (v1.0 - Current Release)
 - **Multi-PDF Ingestion:** Upload up to 5 PDFs simultaneously with automatic metadata tagging (`source` filename & `page` number).
 - **MMR Semantic Retrieval:** Uses Maximum Marginal Relevance (`k=4`, `fetch_k=12`) over `Chroma` vector embeddings (`all-MiniLM-L6-v2`) to balance relevance and context diversity.
-- **Strict Grounding:** Enforces zero-hallucination guardrails—refuses out-of-context queries and cites exact source files and page numbers.
+- **Strict Grounding:** Enforces zero-hallucination guardrails refuses out-of-context queries and cites exact source files and page numbers.
 - **Multi-Session Chat UI:** Streamlit interface with cached embedding loading (`@st.cache_resource`) and switchable chat sessions.
 
 ## Upcoming Roadmap (v2.0 - In Development)
